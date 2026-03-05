@@ -1,0 +1,8 @@
+{
+  "cards": [
+    { "id": 1, "name": "Total Students", "value": 1223, "icon": "students" },
+    { "id": 2, "name": "Total Classes", "value": 32, "icon": "classes" },
+    { "id": 3, "name": "Active Students", "value": 1102, "icon": "active" },
+    { "id": 4, "name": "Attendance Rate", "value": 92, "suffix": "%", "icon": "attendance" }
+  ]
+}
